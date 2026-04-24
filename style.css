@@ -317,8 +317,8 @@ nav.container {
 
 /* Logo container — sized and ready, just drop images/logo.jpg */
 .about-logo-slot {
-    width: 90px;
-    height: 90px;
+    width: 120px;
+    height: 120px;
     flex-shrink: 0;
     border-radius: 50%;
     overflow: hidden;
